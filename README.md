@@ -1,7 +1,7 @@
-# Mateja Vujsic
+# Mateja Vujsić
 Senior Python Backend Engineer
 
-[Download CV (PDF)](./mateja_vujsic_CV.pdf) | [LaTeX source](./mateja_vujsic_CV.tex) | [GitHub](https://github.com/mVujsic) | [LinkedIn](https://linkedin.com/in/mateja-vujsic-272ba82a5) | [Email](mailto:mateja.vujsic@gmail.com)
+[2026 CV with photo](./Mateja_Vujsic_CV.pdf) | [2026 ATS CV without photo](./Mateja_Vujsic_CV_ATS.pdf) | [LaTeX source](./mateja_vujsic_CV.tex) | [GitHub](https://github.com/mVujsic) | [LinkedIn](https://linkedin.com/in/mateja-vujsic-272ba82a5) | [Email](mailto:mateja.vujsic@gmail.com)
 
 ## Quick Navigation
 
@@ -14,86 +14,70 @@ Senior Python Backend Engineer
 
 ## Summary
 
-Backend engineer with strong experience building scalable Python systems and production backend services. Focused on backend architecture, distributed job processing, and cloud infrastructure. Experienced in leading engineering teams and delivering reliable platforms.
+Senior Python backend engineer specializing in distributed systems on AWS. I build FastAPI services and orchestrate wind simulations for wind farms with Apache Airflow and AWS Batch. I have led a team of seven engineers, mentored developers, performed code reviews, and conducted technical interviews.
 
 ## Experience
 
-<details open>
-<summary><b>Senior Software Developer / Team Lead</b> - <a href="https://rbt.rs/">Red-Black Tree D.O.O.</a> (2022 - Present)</summary>
+### **Senior Python Backend Engineer** - [Codetiq D.O.O. Belgrade](https://codetiq.io/) | Apr 2026 - Present
 
-- Design and develop backend systems in Python using Flask, PostgreSQL, Redis, and AWS
-- Lead a Scrum team of 7 engineers and coordinate delivery with product and engineering stakeholders
-- Architect distributed job processing pipelines using Redis and RQ workers
-- Build and maintain REST APIs for production platforms
-- Improve system reliability through monitoring, logging, and DevOps automation
-- Mentor engineers and contribute to architectural decisions
+- Shape the backend architecture of a wind farm simulation platform built from the ground up
+- Build FastAPI services to manage simulation runs, workbooks, and results
+- Orchestrate up to 50 concurrent simulations with Apache Airflow and AWS Batch, including failure recovery
+- Process simulation files up to 5 GB in minutes and secure access to results in Amazon S3
+- Review code and write automated tests for backend services
 
-</details>
+### **Python Software Developer** - [Red-Black Tree D.O.O.](https://rbt.rs/) | 2022 - Apr 2026
 
-<details>
-<summary><b>Python Developer (Freelance)</b> - <a href="https://astora.rs/">Astora Technologies D.O.O.</a> (2021 - 2022)</summary>
+- Built REST APIs on AWS for a UK telemedicine platform serving 65,000+ users
+- Led a Scrum team of seven engineers for over a year
+- Refactored a Python/Flask monolith and optimized PostgreSQL queries
+- Designed distributed job processing pipelines using Redis and RQ
 
-- Developed automation tools using Selenium and reverse engineered APIs
-- Built dashboards and CMS systems for data visualization
-- Implemented asynchronous Python services to improve scalability
-- Integrated external APIs including Facebook GraphQL and Google Analytics
-- Worked with Flask, Django, Quart, Celery, RQ2 and PyQt5
+### **Python Developer (Freelance)** - [Astora Technologies D.O.O.](https://astora.rs/) | 2021 - 2022
 
-</details>
+- Built asynchronous Python services and integrated the Facebook GraphQL and Google Analytics APIs
+- Automated browser tasks with Selenium and reverse-engineered APIs
+- Developed dashboards and content management systems for data visualization
 
-<details>
-<summary><b>C#/PLC Developer</b> - <a href="https://www.tim-ing.com/rs/">TIM-ING Centar</a> (2021)</summary>
+### **C#/PLC Developer** - [TIM-ING Centar](https://www.tim-ing.com/rs/) | 2021
 
-- Developed WPF C# application using Kinect 2 SDK and OpenCV for video processing
+- Developed a WPF C# application using Kinect 2 SDK and OpenCV for video processing
 - Maintained PLC control logic for a 3D industrial bending machine
-
-</details>
 
 ## Technical Skills
 
-<details open>
-<summary><b>Show skills</b></summary>
-
-- Languages: Python, Java, C#, Scala
-- Backend: Flask, Django, REST APIs, Distributed Workers, RQ, Celery
-- Infrastructure: Docker, AWS, Linux, Bash
-- Databases: PostgreSQL, MySQL, SQLite, Redis
-- Tools: Git, Jira, Trello, PyCharm
-
-</details>
+- **Programming languages:** Python, Java, C#, Scala
+- **Backend:** FastAPI, Flask, Django, Quart, REST APIs, asynchronous Python
+- **Distributed processing:** Apache Airflow, AWS MWAA, AWS Batch, RQ, Celery
+- **Cloud and infrastructure:** AWS (S3, RDS, ECS, IAM), Docker, Docker Compose, Linux, Bash
+- **Databases and storage:** PostgreSQL, MySQL, SQLite, Redis, MinIO
+- **Testing and delivery:** Automated testing, Selenium, deployment automation, Git
+- **Additional tools:** PyQt5, OpenCV, Jira, Trello, PyCharm
 
 ## Education
 
-<details open>
-<summary><b>Master's Degree - Electrical Engineering</b> - Faculty of Engineering, University of Kragujevac (2023 - Present)</summary>
+### **Master's Degree - Electrical Engineering** | 2025 - 2026
 
-</details>
+Faculty of Engineering, University of Kragujevac
 
-<details>
-<summary><b>Bachelor's Degree - Electrical Engineering and Computer Science</b> - Faculty of Engineering, University of Kragujevac (2017 - 2022)</summary>
+### **Bachelor's Degree - Electrical Engineering and Computer Science** | 2017 - 2022
 
-Bachelor thesis: Slip Control on a 3D Three-Roll Bending Machine
+Faculty of Engineering, University of Kragujevac
 
-</details>
+Bachelor’s thesis: Slip Control on a 3D Three-Roll Bending Machine
 
 ## Languages
 
-<details open>
-<summary><b>Show languages</b></summary>
-
-- English: C1
-- German: A1
-
-</details>
+- English - C1
+- German - A1
 
 ## Interests
 
-<details open>
-<summary><b>Show interests</b></summary>
+Books, motorcycle riding, 3D modeling (SolidWorks), microcontroller programming
 
-- Books
-- Motorcycle riding
-- 3D modeling (SolidWorks)
-- Microcontroller programming
+## Build both PDFs with XeLaTeX
 
-</details>
+~~~sh
+xelatex -jobname=Mateja_Vujsic_CV mateja_vujsic_CV.tex
+xelatex -jobname=Mateja_Vujsic_CV_ATS '\def\ATS{1}\input{mateja_vujsic_CV.tex}'
+~~~
